@@ -7,7 +7,7 @@ import os
 import time
 
 st.set_page_config(page_title="EchoNotes AI", page_icon="🎙", layout="wide")
-st.title("🎙 SMART TRANSCRIBE AI — Voice to Notes Assistant")
+st.title("🎙 EchoNotes AI — Voice to Notes Assistant")
 
 st.sidebar.header("Settings")
 model_choice = st.sidebar.selectbox("STT Model", ["Local Whisper"])
