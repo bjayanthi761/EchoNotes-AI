@@ -6,7 +6,7 @@ from streamlit_mic_recorder import mic_recorder
 import os
 import time
 
-st.set_page_config(page_title="SMART TRANSCRIBE AI", page_icon="🎙", layout="wide")
+st.set_page_config(page_title="EchoNotes AI", page_icon="🎙", layout="wide")
 st.title("🎙 SMART TRANSCRIBE AI — Voice to Notes Assistant")
 
 st.sidebar.header("Settings")
