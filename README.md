@@ -1,7 +1,7 @@
 # 🎙️ EchoNotes AI
 ### AI-Powered Voice-to-Notes Application
 
-EchoNotes AI is an AI-powered voice-to-notes application that transforms spoken audio into clear, structured notes and concise summaries. It combines **OpenAI Whisper** for speech-to-text transcription and **Google Gemini 2.5 Flash** for intelligent text processing and summarization.
+EchoNotes AI is an AI-powered voice-to-notes application that transforms spoken audio into clear, structured notes and concise summaries. It combines **OpenAI Whisper** for speech-to-text transcription and **Google Gemini 3.5 Flash lite** for intelligent text processing and summarization.
 
 Designed for students, professionals, and educators, EchoNotes AI makes note-taking easier during lectures, meetings, interviews, and other audio-based activities.
 
